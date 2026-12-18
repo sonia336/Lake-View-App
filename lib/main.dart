@@ -131,13 +131,24 @@ class CallPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final contacts = [
-      {'name': 'Reception', 'phone': '+250788123456'},
-      {'name': 'Tour Guide', 'phone': '+250788234567'},
-      {'name': 'Customer Service', 'phone': '+250788345678'},
-      {'name': 'Information Desk', 'phone': '+250788456789'},
-      {'name': 'Management', 'phone': '+250788567890'},
-    ];
+   
+final contacts = [
+  {'name': 'Reception', 'phone': '+250788123456'},
+  {'name': 'Tour Guide', 'phone': '+250788234567'},
+  {'name': 'Customer Service', 'phone': '+250788345678'},
+  {'name': 'Information Desk', 'phone': '+250788456789'},
+  {'name': 'Management', 'phone': '+250788567890'},
+  {'name': 'Booking Office', 'phone': '+250788123457'},
+  {'name': 'Security', 'phone': '+250788123458'},
+  {'name': 'Restaurant', 'phone': '+250788123459'},
+  {'name': 'Transport', 'phone': '+250788123460'},
+  {'name': 'Hotel Manager', 'phone': '+250788123461'},
+  {'name': 'Tourist Support', 'phone': '+250788123462'},
+  {'name': 'Emergency Desk', 'phone': '+250788123463'},
+  {'name': 'Ticket Office', 'phone': '+250788123464'},
+  {'name': 'Visitor Centre', 'phone': '+250788123465'},
+  {'name': 'Administration', 'phone': '+250788123466'},
+];
 
     return Scaffold(
       appBar: AppBar(title: const Text('Call Contacts')),
